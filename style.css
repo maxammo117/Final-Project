@@ -244,7 +244,6 @@ ul {
     border-top: 6px solid #6415ff;
 }
 
-/* middle card is bigger and stands out */
 .pricing-card-featured {
     background-color: #6415ff;
     color: white;
@@ -270,8 +269,7 @@ ul {
     letter-spacing: 1px;
 }
 
-/* on the purple card the duration text needs to be lighter */
-.pricing-card-featured, .plan-duration {
+.pricing-card-featured .plan-duration {
     color: #d6c7ff;
 }
 
@@ -286,24 +284,320 @@ ul {
     font-size: 15px;
 }
 
-.pricing-card-featured, .plan-features li {
+.pricing-card-featured .plan-features li {
     border-bottom: 1px solid #7c4dff;
 }
 
-/* the buy now button on the featured card is white instead of purple */
-.pricing-card-featured, .plan-button {
+.pricing-card-featured .plan-button {
     background-color: white;
     color: #6415ff;
 }
 
-.pricing-card-featured, .plan-button:hover {
+.pricing-card-featured .plan-button:hover {
     background-color: #f0f0f0;
 }
 
+.button-outline {
+    display: inline-block;
+    background-color: white;
+    color: #243e63;
+    font-weight: 700;
+    padding: 14px 32px;
+    border: 1px solid #cbd5e0;
+    border-radius: 9999px;
+    font-size: 15px;
+    margin-top: 24px;
+    transition: background-color 0.3s, color 0.3s;
+}
 
-/* ============================================
-   FOOTER
-   ============================================ */
+.button-outline:hover {
+    background-color: #6415ff;
+    color: white;
+    border-color: #6415ff;
+}
+
+.quality {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.quality-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.quality-text {
+    width: 50%;
+    padding-right: 40px;
+}
+
+.quality-text h2 {
+    font-size: 40px;
+    font-weight: 900;
+    margin-top: 16px;
+    color: #243e63;
+}
+
+.quality-image {
+    width: 50%;
+}
+
+.quality-image img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* STEPS */
+.steps {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.steps-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.steps-image {
+    width: 50%;
+    padding-right: 40px;
+}
+
+.steps-image img {
+    width: 100%;
+}
+
+.steps-text {
+    width: 50%;
+}
+
+.steps-text h2 {
+    font-size: 40px;
+    font-weight: 900;
+    margin-top: 16px;
+    margin-bottom: 30px;
+    color: #243e63;
+}
+
+.step {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.step-number {
+    font-size: 32px;
+    font-weight: 900;
+    color: #cbd5e0;
+    margin-right: 24px;
+}
+
+.step-text h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #243e63;
+}
+
+.step-text p {
+    margin-top: 4px;
+    color: #7c8ba1;
+    font-size: 15px;
+}
+
+.values {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.values-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.values-text {
+    width: 50%;
+    padding-right: 40px;
+}
+
+.values-text h2 {
+    font-size: 40px;
+    font-weight: 900;
+    margin-top: 16px;
+    color: #243e63;
+}
+
+.values-list {
+    display: flex;
+    margin-top: 30px;
+}
+
+.value-box {
+    width: 50%;
+    padding-right: 20px;
+}
+
+.value-box h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #243e63;
+    margin-bottom: 8px;
+}
+
+.value-box p {
+    color: #7c8ba1;
+    font-size: 15px;
+}
+
+.values-image {
+    width: 50%;
+}
+
+.values-image img {
+    width: 100%;
+}
+
+.testimonials {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.testimonials-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.testimonials-image {
+    width: 45%;
+    padding-right: 40px;
+}
+
+.testimonials-image img {
+    width: 100%;
+}
+
+.testimonials-text {
+    width: 55%;
+}
+
+.testimonials-text h2 {
+    font-size: 40px;
+    font-weight: 900;
+    margin-top: 16px;
+    color: #243e63;
+}
+
+.testimonial-card {
+    margin-top: 30px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    padding: 40px;
+}
+
+.testimonial-stars {
+    color: #f6ad55;
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+
+.testimonial-card h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #243e63;
+    margin-top: 16px;
+}
+
+.testimonial-card p {
+    margin-top: 12px;
+    color: #7c8ba1;
+    font-size: 15px;
+}
+
+.testimonial-person {
+    display: flex;
+    align-items: center;
+    margin-top: 24px;
+}
+
+.testimonial-person img {
+    width: 56px;
+    height: 56px;
+    border-radius: 9999px;
+    object-fit: cover;
+    margin-right: 16px;
+}
+
+.testimonial-name {
+    font-weight: 700;
+    color: #243e63;
+}
+
+.testimonial-role {
+    font-size: 14px;
+    color: #7c8ba1;
+}
+
+.start {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.start-box {
+    background-color: #6415ff;
+    border-radius: 8px;
+    padding: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.start-box h2 {
+    font-size: 30px;
+    font-weight: 800;
+    color: white;
+    max-width: 500px;
+}
+
+.start-buttons {
+    display: flex;
+}
+
+.button-white {
+    display: inline-block;
+    background-color: rgb(221, 88, 11);
+    color: #e7e2f1;
+    font-weight: 700;
+    padding: 16px 32px;
+    border-radius: 9999px;
+    font-size: 15px;
+    margin-left: 16px;
+    transition: background-color 0.3s;
+}
+
+.button-white:hover {
+    background-color: #d42323;
+}
+
+.button-outline-white {
+    display: inline-block;
+    background-color: #4d0fc9;
+    color: white;
+    font-weight: 700;
+    padding: 16px 32px;
+    border-radius: 9999px;
+    font-size: 15px;
+    margin-left: 16px;
+    transition: background-color 0.3s;
+}
+
+.button-outline-white:hover {
+    background-color: #3d0b9e;
+}
+
 .footer {
     background-color: #6415ff;
     color: white;
@@ -393,6 +687,46 @@ ul {
         width: 50%;
     }
 
+    .quality-inner,
+    .steps-inner,
+    .values-inner,
+    .testimonials-inner {
+        flex-direction: column;
+    }
+
+    .quality-text,
+    .quality-image,
+    .steps-image,
+    .steps-text,
+    .values-text,
+    .values-image,
+    .testimonials-image,
+    .testimonials-text {
+        width: 100%;
+        padding-right: 0;
+    }
+
+    .quality-image,
+    .values-image,
+    .testimonials-image {
+        margin-top: 40px;
+    }
+
+    .steps-image {
+        margin-top: 40px;
+        order: 2;
+    }
+
+    .start-box {
+        flex-direction: column;
+        text-align: center;
+        padding: 48px 32px;
+    }
+
+    .start-buttons {
+        margin-top: 24px;
+    }
+
     .pricing-grid {
         flex-direction: column;
     }
@@ -414,6 +748,25 @@ ul {
 
     .feature-box {
         width: 100%;
+    }
+
+    .values-list {
+        flex-direction: column;
+    }
+
+    .value-box {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .start-buttons {
+        flex-direction: column;
+    }
+
+    .button-white,
+    .button-outline-white {
+        margin-left: 0;
+        margin-top: 12px;
     }
 
     .section-heading h2 {
