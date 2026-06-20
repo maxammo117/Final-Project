@@ -135,6 +135,43 @@ ul {
     font-size: 16px;
 }
 
+.header-email {
+    display: flex;
+    margin-top: 32px;
+    max-width: 480px;
+    background-color: #f7fafc;
+    border: 1px solid #cbd5e0;
+    border-radius: 9999px;
+    padding: 8px;
+}
+
+.header-email-input {
+    flex: 1;
+    border: none;
+    background: transparent;
+    outline: none;
+    padding: 12px 20px;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    color: #243e63;
+}
+
+.header-email-button {
+    background-color: #6415ff;
+    color: white;
+    font-weight: 700;
+    font-size: 16px;
+    border: none;
+    border-radius: 9999px;
+    padding: 14px 32px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.header-email-button:hover {
+    background-color: #4d0fc9;
+}
+
 .trusted-label {
     margin-top: 60px;
     font-weight: 700;
@@ -523,6 +560,39 @@ ul {
     margin-top: 24px;
 }
 
+.testimonial-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 24px;
+}
+
+.testimonial-bottom .testimonial-person {
+    margin-top: 0;
+}
+
+.testimonial-arrows {
+    display: flex;
+}
+
+.testimonial-arrow {
+    width: 40px;
+    height: 40px;
+    border-radius: 9999px;
+    border: none;
+    background-color: #edf2f7;
+    margin-left: 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s;
+}
+
+.testimonial-arrow:hover {
+    background-color: #e2e8f0;
+}
+
 .testimonial-person img {
     width: 56px;
     height: 56px;
@@ -568,8 +638,8 @@ ul {
 
 .button-white {
     display: inline-block;
-    background-color: rgb(221, 88, 11);
-    color: #e7e2f1;
+    background-color: white;
+    color: #6415ff;
     font-weight: 700;
     padding: 16px 32px;
     border-radius: 9999px;
@@ -579,7 +649,7 @@ ul {
 }
 
 .button-white:hover {
-    background-color: #d42323;
+    background-color: #f0f0f0;
 }
 
 .button-outline-white {
@@ -669,6 +739,11 @@ ul {
     }
 
     .hero-paragraph {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .header-email {
         margin-left: auto;
         margin-right: auto;
     }

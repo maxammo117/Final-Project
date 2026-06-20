@@ -41,7 +41,10 @@
                     Our templates are easy to setup, understand and customize.
                     Fully modular components with a variety of pages and components.
                 </p>
-                <a href="#signup" class="button-primary">Get Started</a>
+                <div class="header-email">
+                    <input type="text" class="header-email-input" placeholder="Your E-mail Address">
+                    <button class="header-email-button">Get Started</button>
+                </div>
 
                 <p class="trusted-label">OUR TRUSTED CUSTOMERS</p>
                 <img class="customers-strip"
@@ -223,8 +226,7 @@
 
     <section class="pricing" id="pricing">
         <div class="container">
-
-            <div class="section-heading">
+          <div class="section-heading">
                 <p class="section-subtitle">PRICING</p>
                 <h2>Reasonable &amp; Flexible Plans.</h2>
                 <p class="section-description">
@@ -234,7 +236,6 @@
             </div>
 
             <div class="pricing-grid">
-
                 <div class="pricing-card">
                     <div class="plan-name">PERSONAL</div>
                     <div class="plan-price">$17.99</div>
@@ -306,11 +307,26 @@
                         cupidatat non proident, sunt in culpa qui officia. Lorem ipsum
                         dolor sit amet, consectetur adipiscing elit.
                     </p>
-                    <div class="testimonial-person">
-                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=3.25&w=512&h=512&q=80" alt="Charlotte Hale">
-                        <div class="testimonial-details">
-                            <div class="testimonial-name">Charlotte Hale</div>
-                            <div class="testimonial-role">Director, Delos Inc.</div>
+                    <div class="testimonial-bottom">
+                        <div class="testimonial-person">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=3.25&w=512&h=512&q=80" alt="Charlotte Hale">
+                            <div class="testimonial-details">
+                                <div class="testimonial-name">Charlotte Hale</div>
+                                <div class="testimonial-role">Director, Delos Inc.</div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-arrows">
+                            <button class="testimonial-arrow">
+                                <svg fill="none" stroke="#6415ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" width="20" height="20">
+                                    <path d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
+                                </svg>
+                            </button>
+                            <button class="testimonial-arrow">
+                                <svg fill="none" stroke="#6415ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" width="20" height="20">
+                                    <path d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                                </svg>
+                            </button>
                         </div>
                     </div>
                 </div>
